@@ -1,4 +1,4 @@
-Uploaded file is a System DEsign cument of a Food Delivery application - Ownly.
+Uploaded file is a System Design cument of a Food Delivery application - Ownly.
 Here the numbers and calculations are based on the assumptions. Aim is to create a basic System design document to ananlyze the application for
 
 1). Functional Requirements (FR) - 
